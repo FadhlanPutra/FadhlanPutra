@@ -33,17 +33,11 @@ You can click the Preview link to take a look at your changes.
 <br>
 
 
-
-
 <h2 align="center">GitHub Statistics</h2>
 <p align="center">
   <img height="165" style="margin-left: 10px; margin-right: 10px;" src="https://github-readme-stats.shion.dev/api?username=FadhlanPutra&theme=dark&hide_border=false&include_all_commits=true&count_private=false" />
   <img height="165" style="margin-left: 10px; margin-right: 10px;" src="https://github-readme-stats.shion.dev/api/top-langs/?username=FadhlanPutra&theme=dark&hide_border=false&layout=compact" />
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=FadhlanPutra&theme=dark&hide_border=false" />
-</p>
-
 
 
 ### :writing_hand: Random Dev Quote
